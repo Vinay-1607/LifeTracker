@@ -1,0 +1,32 @@
+{
+  "name": "LifeTracker",
+  "short_name": "LifeTracker",
+  "description": "Daily schedule, fitness, and diary tracker.",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2ZmZmZmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0iY2VudHJhbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI4MCIgZmlsbD0iIzI1NjNlYiI+zrE8L3RleHQ+PC9zdmc+",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My Diary",
+      "short_name": "Diary",
+      "description": "Open your personal diary",
+      "url": "/?tab=diary",
+      "icons": [
+        {
+           "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDU4NTAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYzYTIgMiAwIDAgMS0yIDJIMUM5IDhhMSAxIDAgMCAxLTEtMVY1YTEgMSAwIDAgMSAxLTFoMTB6Ii8+PHBhdGggZD0iTTE5IDEzYTIgMiAwIDAgMSAyIDJ2M2EyIDIgMCAwIDEtMiAySDljLTEuMSAwLTItLjktMi0yVjVjMC0xLjEuOS0yIDItMmg1bDUgNXY2eiIvPjwvc3ZnPg==",
+           "sizes": "192x192",
+           "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

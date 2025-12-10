@@ -1,0 +1,7 @@
+{
+  "name": "LifeTracker",
+  "description": "A comprehensive daily activity tracker integrating university schedules, workout routines, and AI-powered logging.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
